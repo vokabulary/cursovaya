@@ -7,7 +7,7 @@ source.include_exts = py,png,jpg,kv,atlas,ttf,json
 version = 0.1
 
 # Все библиотеки, которые импортируете (кроме стандартных)
-requirements = python3==3.11.5,hostpython3==3.11.5,kivy==2.3.0
+requirements = python3==3.11.5,hostpython3==3.11.5,kivy==2.3.1
 
 orientation = portrait
 fullscreen = 0
